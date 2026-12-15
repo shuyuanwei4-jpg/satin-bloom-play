@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 504" preserveAspectRatio="none">
+<defs>
+<linearGradient id="g" x2=".35" y2="1"><stop stop-color="#fffde3"/><stop offset=".42" stop-color="#f1c784"/><stop offset="1" stop-color="#fffde3"/></linearGradient>
+<linearGradient id="b" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".44" stop-color="#8df0f7"/><stop offset=".46" stop-color="#489dac"/><stop offset="1" stop-color="#edffff"/></linearGradient>
+<g id="rim" stroke="url(#g)" fill="none" stroke-width="1.4">
+<path d="M160 18Q53 9 9 140Q20 63 79 34Q112 16 160 18M12 187V143L4 157L12 171M12 354V436Q14 480 66 491H140M4 435Q34 491 110 496L156 487"/>
+<path fill="#fdf9dfad" d="M160 5Q133 5 104 21Q137 17 152 13L160 25M160 5Q138 23 122 26Q138 26 160 19M7 445Q43 462 58 488Q24 476 7 445M42 495Q72 479 95 492Z"/>
+<path fill="url(#b)" d="M12 128L17 154L12 179L7 154ZM9 415L15 433L10 447L5 433ZM160 479L144 492L160 501Z"/>
+<path fill="#fffbd4" d="M30 450Q31 462 40 462Q31 463 30 476Q29 463 21 462Q29 461 30 450M59 49Q60 59 70 60Q60 61 59 72Q58 61 49 60Q58 59 59 49"/>
+</g></defs><use href="#rim"/><use href="#rim" transform="translate(320 0) scale(-1 1)"/>
+</svg>

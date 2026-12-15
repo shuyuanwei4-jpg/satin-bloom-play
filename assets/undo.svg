@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+ <defs>
+  <linearGradient id="gold" x2=".3" y2="1">
+   <stop stop-color="#fffde1"/><stop offset=".18" stop-color="#efb86c"/><stop offset=".38" stop-color="#fff5cc"/><stop offset=".6" stop-color="#bb6a29"/><stop offset=".78" stop-color="#ffe4a1"/><stop offset="1" stop-color="#ba6f36"/>
+  </linearGradient>
+  <linearGradient id="jade" x1="0" y1=".3" x2="1" y2=".82">
+   <stop stop-color="#267f90"/><stop offset=".2" stop-color="#9bf4e5"/><stop offset=".45" stop-color="#38b5c0"/><stop offset=".75" stop-color="#c6ffef"/><stop offset="1" stop-color="#3697ad"/>
+  </linearGradient>
+  <path id="curl" d="M6 41 44 10 43 27C80 24 96 48 91 70Q88 82 79 91C83 63 65 50 43 55L44 72Z"/>
+ </defs>
+ <g stroke-linejoin="round">
+  <use href="#curl" transform="translate(0 2)" fill="#9d5424" stroke="#7e4826" stroke-width="3"/>
+  <use href="#curl" fill="url(#gold)" stroke="#ffc983" stroke-width="2"/>
+  <path d="M14 41 39 19 38 32C70 27 91 45 87 72 79 52 64 46 38 50L39 62Z" fill="url(#jade)" stroke="#a6642e" stroke-width="1.4"/>
+  <path d="M14 41 39 19 31 40 38 61Z" fill="#52c6c8"/>
+  <path d="M14 41 31 40 38 61Z" fill="#23798e"/>
+  <path d="M14 41 39 19 31 40Z" fill="#b3fff3"/>
+  <path d="M38 32 53 30 45 41 61 49 69 34 76 54 83 46 87 72Q71 44 38 50Z" fill="#157a96" opacity=".48"/>
+  <path d="M39 33 45 41 38 50 60 48 53 31 69 35 61 48 76 54 83 46 87 71" stroke="#faffef" stroke-opacity=".64" stroke-width="1.2" fill="none"/>
+  <path d="M12 40 40 17 39 31Q70 25 83 46M14 42 40 64M43 52Q79 46 84 77" fill="none" stroke="#fff8d2" stroke-width="2"/>
+  <path d="M8 41 32 40 42 12M32 40 43 69M32 40Q80 35 88 69" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M38 30 46 40 38 51 30 40Z" fill="#ffebbe" stroke="#bd7439" stroke-width="1.2"/>
+  <path d="M38 33 43 40 38 47 33 40Z" fill="#f3a987"/><path d="M33 40 38 33 43 40Z" fill="#fff9f5"/>
+  <path fill="#fffef2" d="M65 20Q66 32 77 33Q66 34 65 46Q64 34 53 33Q64 32 65 20M24 40Q25 49 32 50Q25 51 24 59Q23 51 15 50Q23 49 24 40"/>
+ </g>
+</svg>

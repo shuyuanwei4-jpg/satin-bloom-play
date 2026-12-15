@@ -1,0 +1,10 @@
+Impact Sounds by Kenney
+https://kenney.nl/assets/impact-sounds
+Creative Commons Zero 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Original Ogg files from the Kenney pack mirror
+https://cc0-sounds.exi.software/download/kenney_impactsounds/
+
+Satin Bloom uses three short mixes of these recordings. The optional
+pack-sounds.py script rebuilds assets/chimes.js at 24 kHz, mono, PCM16.
+The web and offline builds play the mixes without network access.
