@@ -29,3 +29,12 @@ is allowed under their individual terms. Do not repackage, resell, redistribute
 as voice samples, or use for AI training. These recordings are not CC0.
 Edits include excerpting, sequencing, level and pitch adjustment, and encoding.
 Source pages, takes and captions are documented in audio/ja.json.
+
+Additional breath recording in the card mixes
+"epanody--heavy_sighing.wav" by deleted_user_1390811 (Freesound)
+https://freesound.org/people/deleted_user_1390811/sounds/86677/
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+Source MP3: https://cdn.freesound.org/previews/86/86677_1390811-hq.mp3
+Excerpted, downmixed, filtered, adjusted for pitch and level, and sequenced
+with separate dialogue. CC BY applies to this source, not to the actors' lines.
