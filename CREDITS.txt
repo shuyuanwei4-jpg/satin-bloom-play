@@ -8,3 +8,24 @@ https://cc0-sounds.exi.software/download/kenney_impactsounds/
 Satin Bloom uses three short mixes of these recordings. The optional
 pack-sounds.py script rebuilds assets/chimes.js at 24 kHz, mono, PCM16.
 The web and offline builds play the mixes without network access.
+
+Japanese card reactions (in-game use only)
+フリーボイス素材屋すぱらんど。/すぱるな瀟洒
+https://soalunashosya.jimdofree.com/女性/
+https://soalunashosya.jimdofree.com/女性2/
+https://soalunashosya.jimdofree.com/利用規約/
+
+雛乃木まや (free voice recordings)
+https://hinanogimaya.com/download/
+https://hinanogimaya.com/3029/
+https://hinanogimaya.com/1713/
+https://hinanogimaya.com/2164/
+https://hinanogimaya.com/616/
+https://hinanogimaya.com/2962/
+https://hinanogimaya.com/759/
+
+Recordings belong to the respective performers. Commercial use within games
+is allowed under their individual terms. Do not repackage, resell, redistribute
+as voice samples, or use for AI training. These recordings are not CC0.
+Edits include excerpting, sequencing, level and pitch adjustment, and encoding.
+Source pages, takes and captions are documented in audio/ja.json.
