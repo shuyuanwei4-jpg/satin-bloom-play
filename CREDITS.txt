@@ -5,9 +5,8 @@ https://creativecommons.org/publicdomain/zero/1.0/
 Original Ogg files from the Kenney pack mirror
 https://cc0-sounds.exi.software/download/kenney_impactsounds/
 
-Satin Bloom uses three short mixes of these recordings. The optional
-pack-sounds.py script rebuilds assets/chimes.js at 24 kHz, mono, PCM16.
-The web and offline builds play the mixes without network access.
+These legacy samples are kept for the optional pack-sounds.py script.
+The current build uses a quiet synthesized note for matches instead.
 
 Japanese card reactions (in-game use only)
 フリーボイス素材屋すぱらんど。/すぱるな瀟洒
@@ -30,11 +29,4 @@ as voice samples, or use for AI training. These recordings are not CC0.
 Edits include excerpting, sequencing, level and pitch adjustment, and encoding.
 Source pages, takes and captions are documented in audio/ja.json.
 
-Additional breath recording in the card mixes
-"epanody--heavy_sighing.wav" by deleted_user_1390811 (Freesound)
-https://freesound.org/people/deleted_user_1390811/sounds/86677/
-Creative Commons Attribution 3.0 Unported
-https://creativecommons.org/licenses/by/3.0/
-Source MP3: https://cdn.freesound.org/previews/86/86677_1390811-hq.mp3
-Excerpted, downmixed, filtered, adjusted for pitch and level, and sequenced
-with separate dialogue. CC BY applies to this source, not to the actors' lines.
+Japanese card reactions are denoised from the original voice recordings.
